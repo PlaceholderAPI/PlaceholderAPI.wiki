@@ -1,5 +1,12 @@
 [readme]: https://github.com/PlaceholderAPI/PlaceholderAPI/blob/wiki/README.md
 
+> [!IMPORTANT]
+> The Wiki has been moved! You can now find it here: https://wiki.placeholderapi.com
+>
+> This particulare page can be found here: https://wiki.placeholderapi.com/faq/
+
+----
+
 Here are frequently asked questions about stuff related to PlaceholderAPI.
 
 ## What is an Expansion?
