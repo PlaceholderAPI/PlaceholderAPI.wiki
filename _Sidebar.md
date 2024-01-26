@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://wiki.placeholderapi.com/assets/img/wiki-logo.png" alt="PlaceholderAPI">
+  <img src="https://wiki.placeholderapi.com/assets/img/favicons/android-chrome-512x512.png" alt="PlaceholderAPI">
 </p>
 
 **[[Main page|Home]]**
