@@ -1,3 +1,10 @@
+> [!IMPORTANT]
+> The Wiki has been moved! You can now find it here: https://wiki.placeholderapi.com
+>
+> This particulare page can be found here: https://wiki.placeholderapi.com/users/commands/
+
+----
+
 This page shows all commands, including with a detailed description of what every command does.
 
 ## Overview
