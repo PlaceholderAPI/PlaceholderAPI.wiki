@@ -1,3 +1,10 @@
+> [!IMPORTANT]
+> The Wiki has been moved! You can now find it here: https://wiki.placeholderapi.com
+>
+> This particulare page can be found here: https://wiki.placeholderapi.com/common-issues/
+
+----
+
 This page lists common issues you may encounter with PlaceholderAPI and how you can solve them.
 
 If you have more questions, feel free to join the [Discord Server](https://discord.gg/helpchat).
