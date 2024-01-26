@@ -1,3 +1,10 @@
+> [!IMPORTANT]
+> The Wiki has been moved! You can now find it here: https://wiki.placeholderapi.com
+>
+> This particulare page can be found here: https://wiki.placeholderapi.com/users/plugins-using-placeholderapi/
+
+----
+
 This here is a list of all plugins supporting PlaceholderAPI by either having their own placeholders added, or just allowing other placeholders to be used.  
 If your plugin isn't shown here and you want it to be added, [read the Wiki README](https://github.com/PlaceholderAPI/PlaceholderAPI/blob/wiki/README.md) on how you can submit your changes.
 
