@@ -1,3 +1,10 @@
+> [!IMPORTANT]
+> The Wiki has been moved! You can now find it here: https://wiki.placeholderapi.com
+>
+> This particulare page can be found here: https://wiki.placeholderapi.com/users/using-placeholders/
+
+----
+
 This page is intended for server owners or server staff who want to learn how to use placeholders in a plugin.
 
 If you're a developer and would like to learn how to provide placeholders or support placeholders from other plugins in your own, check out [[Hook into PlaceholderAPI]].
