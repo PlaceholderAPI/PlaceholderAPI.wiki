@@ -1,3 +1,10 @@
+> [!IMPORTANT]
+> The Wiki has been moved! You can now find it here: https://wiki.placeholderapi.com
+>
+> This particulare page can be found here: https://wiki.placeholderapi.com/developers/expansion-cloud/
+
+----
+
 ## About
 PlaceholderAPI uses an expansion-cloud (A website that has all kinds of expansions stored), to download jar-files, that contain the placeholders for it to use.
 
