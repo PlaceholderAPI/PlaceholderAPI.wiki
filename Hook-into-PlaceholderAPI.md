@@ -6,6 +6,13 @@
 [GitHubBadge]: https://img.shields.io/github/v/release/PlaceholderAPI/PlaceholderAPI?label=GitHub%20Release
 [GitHub]: /PlaceholderAPI/PlaceholderAPI/releases/latest
 
+> [!IMPORTANT]
+> The Wiki has been moved! You can now find it here: https://wiki.placeholderapi.com
+>
+> This particulare page can be found here: https://wiki.placeholderapi.com/developers/using-placeholderapi/
+
+----
+
 > [![SpigotBadge]][Spigot] [![GitHubBadge]][GitHub]
 >
 > ![APIBadge]  
