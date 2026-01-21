@@ -11,17 +11,9 @@
 >
 > This particular page can be found here: https://wiki.placeholderapi.com/developers/using-placeholderapi/
 
-
-
-
-
-
-
-
-
-
-
-
+<br>
+<br>
+<br>
 
 ----
 
