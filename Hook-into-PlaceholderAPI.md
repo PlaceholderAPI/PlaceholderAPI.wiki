@@ -33,7 +33,7 @@ Replace `{VERSION}` with the version listed at the top of this page.
     <repositories>
         <repository>
             <id>placeholderapi</id>
-            <url>https://repo.extendedclip.com/content/repositories/placeholderapi/</url>
+            <url>https://repo.helpch.at/releases</url>
         </repository>
     </repositories>
     <dependencies>
