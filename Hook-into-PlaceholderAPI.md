@@ -53,7 +53,7 @@ Replace `{VERSION}` with the version listed at the top of this page.
 ```gradle
 repositories {
     maven {
-        url = 'https://repo.extendedclip.com/content/repositories/placeholderapi/'
+        url = 'https://repo.helpch.at/releases'
     }
 }
 
