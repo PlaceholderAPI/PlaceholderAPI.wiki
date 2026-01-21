@@ -9,7 +9,19 @@
 > [!IMPORTANT]
 > The Wiki has been moved! You can now find it here: https://wiki.placeholderapi.com
 >
-> This particulare page can be found here: https://wiki.placeholderapi.com/developers/using-placeholderapi/
+> This particular page can be found here: https://wiki.placeholderapi.com/developers/using-placeholderapi/
+
+
+
+
+
+
+
+
+
+
+
+
 
 ----
 
